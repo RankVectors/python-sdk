@@ -122,9 +122,9 @@ configuration = rankvectors.Configuration(
 
 ## Support
 
-- **Documentation**: https://docs.rankvectors.com
-- **Support**: support@rankvectors.com
-- **GitHub**: https://github.com/rankvectors
+- **Documentation**: https://rankvectors.com/docs
+- **Support**: tj@rankvectors.com
+- **GitHub**: https://github.com/RankVectors/python-sdk
 
 ## License
 
